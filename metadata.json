@@ -1,0 +1,5 @@
+{
+  "name": "PowerAudio AI",
+  "description": "Un lecteur de musique haute-fidélité inspiré de Poweramp avec visualisation audio en temps réel, égaliseur paramétrique et DJ alimenté par Gemini.",
+  "requestFramePermissions": []
+}
